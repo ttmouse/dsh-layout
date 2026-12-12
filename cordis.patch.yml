@@ -1,0 +1,6 @@
+# dsh-layout bundle patch: makes the plugin visible to the web shell.
+# The entry id is deployment-local; the package name must match package.json.
+
+- insert:
+    - id: dsh-layout
+      name: 'dsh-layout'
